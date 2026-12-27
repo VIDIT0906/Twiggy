@@ -3,6 +3,7 @@ uvicorn[standard]
 pymongo==4.20.3
 pydantic==2.14.4
 pydantic-settings
+mcp==2.4.1
 pwdlib[argon2]
 email-validator
 tzdata

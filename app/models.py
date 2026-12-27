@@ -43,6 +43,14 @@ class TokenResponse(BaseModel):
     token: str
 
 
+class DishBrief(BaseModel):
+    id: str
+    name: str
+    price: int
+    spice_level: int
+    eta_minutes: int
+
+
 class RestaurantOut(BaseModel):
     """Deliberately has no `description`: it is untrusted text and never leaves the DB."""
 
@@ -55,6 +63,7 @@ class RestaurantOut(BaseModel):
     open_now: bool
     eta_minutes: int
     matching_dishes: int
+    top_dishes: list[DishBrief] = []
 
 
 class DishOut(BaseModel):

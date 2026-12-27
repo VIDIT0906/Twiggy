@@ -1,7 +1,7 @@
 from pymongo.asynchronous.database import AsyncDatabase
 
 from app.core.errors import DomainError
-from app.models import DishOut, MenuOut, RestaurantOut
+from app.models import DishBrief, DishOut, MenuOut, RestaurantOut
 from app.services.geo import eta_minutes, is_open
 from app.services.guardrails import Constraints
 
@@ -52,6 +52,8 @@ async def search_restaurants(
             id=rid, **{k: restaurants[rid][k] for k in ("name", "city", "cuisine", "rating", "price_band")},
             open_now=is_open(restaurants[rid]), eta_minutes=min(d.eta_minutes for d in dishes),
             matching_dishes=len(dishes),
+            top_dishes=[DishBrief(**d.model_dump(include=set(DishBrief.model_fields)))
+                        for d in sorted(dishes, key=lambda d: (-d.rating, d.price, d.id))[:3]],
         )
         for rid, dishes in hits.items()
     ]

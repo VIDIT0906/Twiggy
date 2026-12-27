@@ -2,6 +2,6 @@
 __pycache__/
 *.pyc
 .venv/
+node_modules/
 web/dist/
 1797832421911-twiggy_genie_v1.zip
-twiggy_genie_v1/

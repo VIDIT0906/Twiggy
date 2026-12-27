@@ -1,17 +1,29 @@
 from contextlib import asynccontextmanager
 
+from starlette.routing import Route
+
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
 from app.api import auth, commerce
 from app.core.db import close_db, ensure_indexes, get_db
 from app.core.errors import DomainError
+from app.mcp.server import build_mcp_app
+from scripts.seed import seed
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    await ensure_indexes(get_db())
-    yield
+    db = get_db()
+    await ensure_indexes(db)
+    if not await db.dishes.estimated_document_count():
+        await seed(db)
+    mcp_server, mcp_app = build_mcp_app()  # a session manager can only run once
+    route = Route("/mcp", endpoint=mcp_app)
+    app.router.routes.append(route)
+    async with mcp_server.session_manager.run():
+        yield
+    app.router.routes.remove(route)
     await close_db()
 
 
