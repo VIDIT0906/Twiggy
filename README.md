@@ -43,3 +43,8 @@ and `LLM_MODEL`), then open `/`.
 Writes `evals/results.md`.
 
 <!-- results -->
+
+## Streamlit UI
+    pip install -r ui/requirements.txt
+    API_URL=http://localhost:8000 streamlit run ui/streamlit_app.py
+On Streamlit Community Cloud: main file `ui/streamlit_app.py`, secret `API_URL = "https://HOST"`.

@@ -21,7 +21,7 @@ input,select,button{font:inherit;padding:7px;margin:3px 0}form{display:flex;gap:
 </form>
 <main id="app" hidden><section>
  <div id="log"></div>
- <form id="say"><input name="q" placeholder="something spicy under ₹300, no peanuts" autocomplete="off" required><button>Send</button><button type="button" id="reset">New chat</button></form>
+ <form id="say"><input name="q" placeholder="something spicy under ₹300, no peanuts" autocomplete="off" required><button>Send</button><button type="button" id="newchat">New chat</button></form>
 </section><aside><b>Cart</b><div id="cart" class="m"></div><b>Latest order</b><div id="order" class="m">None</div><button id="out">Log out</button></aside></main>
 <script>
 const $=id=>document.getElementById(id);let token=sessionStorage.getItem('t'),orderId=null;
@@ -47,6 +47,6 @@ $('say').onsubmit=async e=>{e.preventDefault();const form=e.target,q=form.q.valu
     if(ev.type==='reply'||ev.type==='error')add('bot',ev.text);
     if(ev.type==='order'){orderId=ev.order.id;track()}}}
  }catch{add('bot','Connection problem. Please try again.')}finally{btn.disabled=false;cart()}};
-$('reset').onclick=async()=>{await api('/chat',{method:'DELETE'});$('log').textContent='';cart()};
+$('newchat').onclick=async()=>{await api('/chat',{method:'DELETE'});$('log').textContent='';cart()};
 $('out').onclick=logout;setInterval(track,5000);show();
 </script></body></html>
