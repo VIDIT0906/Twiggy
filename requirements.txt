@@ -1,0 +1,8 @@
+fastapi==0.168.4
+uvicorn[standard]
+pymongo==4.20.3
+pydantic==2.14.4
+pydantic-settings
+pwdlib[argon2]
+email-validator
+tzdata
