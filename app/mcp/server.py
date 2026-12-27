@@ -42,6 +42,7 @@ def build_server() -> MCPServer:
     async def search_restaurants(
         ctx: Context,
         cuisine: str | None = None,
+        restaurant_name: Annotated[str | None, Field(description="Find a restaurant by name")] = None,
         veg: Annotated[bool | None, Field(description="Only vegetarian dishes")] = None,
         max_price: Annotated[int | None, Field(description="Max price of one dish, rupees")] = None,
         min_rating: float | None = None,
@@ -55,7 +56,8 @@ def build_server() -> MCPServer:
             c = cart.constraints_for(user, await cart.load_cart(db, user["_id"]))
             found = await catalogue.search_restaurants(
                 db, user, c, cuisine=cuisine, veg=veg, max_price=max_price, min_rating=min_rating,
-                max_eta=max_eta, min_spice=min_spice, query=dish_query, limit=limit)
+                max_eta=max_eta, min_spice=min_spice, query=dish_query, limit=limit,
+                name=restaurant_name)
             return SearchOut(restaurants=found)
 
     @mcp.tool()

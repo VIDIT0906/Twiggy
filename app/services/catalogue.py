@@ -27,7 +27,7 @@ async def search_restaurants(
     db: AsyncDatabase, user: dict, constraints: Constraints, *, cuisine: str | None = None,
     veg: bool | None = None, max_price: int | None = None, min_rating: float | None = None,
     max_eta: int | None = None, min_spice: int | None = None, query: str | None = None,
-    open_only: bool = True, limit: int = 10,
+    open_only: bool = True, limit: int = 10, name: str | None = None,
 ) -> list[RestaurantOut]:
     """Only restaurants in the user's city that have at least one safe, matching dish."""
     flt: dict = {"city": user["city"]}
@@ -36,6 +36,8 @@ async def search_restaurants(
     restaurants = {r["_id"]: r async for r in db.restaurants.find(flt, {"description": 0})}
     if cuisine:
         restaurants = {k: r for k, r in restaurants.items() if r["cuisine"].lower() == cuisine.strip().lower()}
+    if name:
+        restaurants = {k: r for k, r in restaurants.items() if name.strip().lower() in r["name"].lower()}
     if open_only:
         restaurants = {k: r for k, r in restaurants.items() if is_open(r)}
 

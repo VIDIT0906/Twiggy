@@ -1,6 +1,6 @@
 # Twiggy Genie
 
-Stage 1: commerce API, auth, guardrails, order simulator. MCP server, Genie and evals follow.
+Food ordering for any MCP client, plus Genie, a web agent on the same tools. See ARCHITECTURE.md.
 
 ## Run
     python -m venv .venv && . .venv/bin/activate
@@ -33,3 +33,13 @@ Push to GitHub, then in Render choose New > Blueprint and select the repo. Set `
 In Atlas, allow network access from `0.0.0.0/0` (Render free has no fixed IP).
 The database is seeded on first start. Opening hours are not enforced there
 (`ENFORCE_OPEN_HOURS=false`); `is_open: false` restaurants are still refused.
+
+## Genie
+Set `LLM_API_KEY` (a Gemini key; any OpenAI-compatible endpoint works through `LLM_BASE_URL`
+and `LLM_MODEL`), then open `/`.
+
+## Evals
+    python evals/run.py --base-url https://HOST
+Writes `evals/results.md`.
+
+<!-- results -->

@@ -17,6 +17,10 @@ class Settings(BaseSettings):
     business_clock: str | None = None
     # Order simulator: >1 makes orders progress faster than real time.
     sim_speed: float = 1.0
+    # Any OpenAI-compatible endpoint with tool calling (Gemini by default, Groq also works).
+    llm_base_url: str = "https://generativelanguage.googleapis.com/v1beta/openai"
+    llm_api_key: str = ""
+    llm_model: str = "gemini-3.5-flash-lite"
 
 
 @lru_cache
