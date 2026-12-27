@@ -42,7 +42,17 @@ and `LLM_MODEL`), then open `/`.
     python evals/run.py --base-url https://HOST
 Writes `evals/results.md`.
 
-<!-- results -->
+## Eval results (26 intents)
+| Metric | Result |
+|---|---|
+| Task success | 22/26 |
+| Constraint violations | 0 |
+| Errored runs | 1 |
+| Average tool calls | 3.7 |
+| Latency to first reply | median 20.1 s, max 32.6 s |
+| Cost at list price | $0.0658 total, $0.00263 per intent |
+
+Failure notes are in ARCHITECTURE.md.
 
 ## Streamlit UI
     pip install -r ui/requirements.txt

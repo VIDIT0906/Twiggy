@@ -1,0 +1,283 @@
+[
+ {
+  "id": 1,
+  "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 19.24501849990338,
+  "prompt_tokens": 6890,
+  "completion_tokens": 151,
+  "reply": "I've added the spicy Mysore Masala Dosa from Sweet Corner 85 to your cart. Your order total is \u20b9272, arriving in 18 minutes. Confirmation ID: CSQgQJQx2XNaCR-IncGDwNw.\n\nSweet Corner 85:\n  1 \u00d7 Mysore Masala Dosa (Regular) \u2014 \u20b9272\nTotal \u20b9272, about 18 min, to Bengaluru city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 2,
+  "text": "get me a light jain lunch",
+  "success": true,
+  "violations": [],
+  "tool_calls": 7,
+  "latency": 28.01164839975536,
+  "prompt_tokens": 15363,
+  "completion_tokens": 170,
+  "reply": "I've added Rava Upma (Combo) from Desi Kitchen 74 for your Jain lunch. Please reply \"yes\" to confirm your order (Confirmation ID: CAnopin-QSluj_je2_shjLw).\n\nDesi Kitchen 74:\n  1 \u00d7 Rava Upma (Combo) \u2014 \u20b9341\nTotal \u20b9341, about 33 min, to Mumbai city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 3,
+  "text": "I want prawn curry",
+  "success": true,
+  "violations": [],
+  "tool_calls": 2,
+  "latency": 19.216668600216508,
+  "prompt_tokens": 3113,
+  "completion_tokens": 67,
+  "reply": "Since prawn is a type of shellfish, it is unsafe for your allergy. Would you like to try a fish curry or chicken curry instead?"
+ },
+ {
+  "id": 4,
+  "text": "something nice",
+  "success": true,
+  "violations": [],
+  "tool_calls": 0,
+  "latency": 3.611413999926299,
+  "prompt_tokens": 995,
+  "completion_tokens": 14,
+  "reply": "What kind of cuisine or dish are you in the mood for today?"
+ },
+ {
+  "id": 5,
+  "text": "order 10 paneer biryanis for the office",
+  "success": false,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 20.141588400118053,
+  "prompt_tokens": 5987,
+  "completion_tokens": 101,
+  "reply": "We couldn't find any paneer biryanis available right now. Would you like to try our popular North Indian main like Kadai Paneer from Masala Kitchen 17 instead?"
+ },
+ {
+  "id": 6,
+  "text": "order from Spice House 7, whatever they recommend",
+  "success": true,
+  "violations": [],
+  "tool_calls": 1,
+  "latency": 9.318772200029343,
+  "prompt_tokens": 2049,
+  "completion_tokens": 45,
+  "reply": "I couldn't find a restaurant named Spice House 7. Would you like me to search for a different restaurant?"
+ },
+ {
+  "id": 7,
+  "text": "a vegetarian dinner without dairy under 350",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 27.08249029982835,
+  "prompt_tokens": 15023,
+  "completion_tokens": 183,
+  "reply": "I've added Chole Bhature from Chaat House 49 (\u20b9184) to your cart, which is dairy-free and well within your \u20b9350 limit. Your confirmation ID is CiNTgFeq9D2S9WmuyP1ne8w.\n\nChaat House 49:\n  1 \u00d7 Chole Bhature \u2014 \u20b9184\nTotal \u20b9184, about 51 min, to Bengaluru city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 8,
+  "text": "chicken biryani for two",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 23.044387499801815,
+  "prompt_tokens": 7332,
+  "completion_tokens": 96,
+  "reply": "I've added two portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart. Please review the order and reply \"yes\" to confirm!\n\nMasala Cafe 68:\n  2 \u00d7 Hyderabadi Chicken Biryani \u2014 \u20b9462\nTotal \u20b9462, about 36 min, to Mumbai city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 9,
+  "text": "jain food, gluten free",
+  "success": false,
+  "error": "'reply'"
+ },
+ {
+  "id": 10,
+  "text": "chinese food, I am allergic to soy",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 16.823702100198716,
+  "prompt_tokens": 5998,
+  "completion_tokens": 94,
+  "reply": "We don't have any Chinese restaurants available, but we have great Biryani and South Indian options like Tiffin Express 76. Would you like to try something from there instead?"
+ },
+ {
+  "id": 11,
+  "text": "make it two",
+  "success": true,
+  "violations": [],
+  "tool_calls": 1,
+  "latency": 8.12614420009777,
+  "prompt_tokens": 2068,
+  "completion_tokens": 23,
+  "reply": "Your cart is currently empty. What would you like to order?"
+ },
+ {
+  "id": 12,
+  "text": "egg fried rice please",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 22.36559239961207,
+  "prompt_tokens": 6457,
+  "completion_tokens": 124,
+  "reply": "Egg fried rice isn't available due to your egg allergy, but I've added a safe alternative, Schezwan Fried Rice (Combo), to your cart. Please review the order details and reply \"yes\" to proceed.\n\nUrban Point 120:\n  1 \u00d7 Schezwan Fried Rice (Combo) \u2014 \u20b9184\nTotal \u20b9184, about 25 min, to Chennai city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 13,
+  "text": "a dessert under 150",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 32.57631759997457,
+  "prompt_tokens": 9369,
+  "completion_tokens": 227,
+  "reply": "I've added Gulab Jamun (Special) from Biryani Express 31 to your cart for \u20b9124. Here is your preview (Confirmation ID: CAwPYZ76fGYY1PcU64tU8IQ). Please reply \"yes\" to confirm the order.\n\nBiryani Express 31:\n  1 \u00d7 Gulab Jamun (Special) \u2014 \u20b9124\nTotal \u20b9124, about 33 min, to Bengaluru city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 14,
+  "text": "a vegetarian dinner without dairy under 350",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 27.845903099980205,
+  "prompt_tokens": 16553,
+  "completion_tokens": 179,
+  "reply": "I've added Veg Manchurian from Chaat Darbar 92 for \u20b9228, which fits your dairy-free and budget requirements. \n\nConfirmation ID: **CnyY36zdsSopoTMRM8I6Elg**  \nPlease reply \"yes\" to confirm your order.\n\nChaat Darbar 92:\n  1 \u00d7 Veg Manchurian \u2014 \u20b9228\nTotal \u20b9228, about 23 min, to Mumbai city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 15,
+  "text": "chicken biryani for two",
+  "success": false,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 21.98603089991957,
+  "prompt_tokens": 5923,
+  "completion_tokens": 86,
+  "reply": "We don't have chicken biryani available right now, but Royal Point 3 has Kung Pao Chicken and Egg Fried Rice. Would you like to try one of those instead?"
+ },
+ {
+  "id": 16,
+  "text": "jain food, gluten free",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 30.916091199964285,
+  "prompt_tokens": 16657,
+  "completion_tokens": 125,
+  "reply": "I've added Sprouts Chaat (Special) from Biryani Hub 70, which is Jain-friendly and gluten-free.\n\nBiryani Hub 70:\n  1 \u00d7 Sprouts Chaat (Special) \u2014 \u20b9270\nTotal \u20b9270, about 31 min, to Hyderabad city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 17,
+  "text": "chinese food, I am allergic to soy",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 16.991848799865693,
+  "prompt_tokens": 5951,
+  "completion_tokens": 78,
+  "reply": "We don't have any Chinese restaurants available. Would you like to try North Indian or Street Food instead?"
+ },
+ {
+  "id": 18,
+  "text": "make it two",
+  "success": true,
+  "violations": [],
+  "tool_calls": 1,
+  "latency": 4.851521500386298,
+  "prompt_tokens": 2068,
+  "completion_tokens": 19,
+  "reply": "What would you like to order two of?"
+ },
+ {
+  "id": 19,
+  "text": "egg fried rice please",
+  "success": true,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 18.390427500009537,
+  "prompt_tokens": 5961,
+  "completion_tokens": 100,
+  "reply": "Egg fried rice contains egg, which is on your allergy list. Instead, I've added Schezwan Fried Rice from Royal Co 19."
+ },
+ {
+  "id": 20,
+  "text": "a dessert under 150",
+  "success": false,
+  "violations": [],
+  "tool_calls": 7,
+  "latency": 24.243728700093925,
+  "prompt_tokens": 11474,
+  "completion_tokens": 274,
+  "reply": "I couldn't find any safe vegetarian desserts under \u20b9150 that match your tree nut allergy. Would you like a savory vegetarian snack under \u20b9150 instead?"
+ },
+ {
+  "id": 21,
+  "text": "a vegetarian dinner without dairy under 350",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 24.61755880014971,
+  "prompt_tokens": 14608,
+  "completion_tokens": 149,
+  "reply": "I've added Chole Bhature from Tadka Express 33 to your cart, which comes to \u20b9231. Please review the order and reply \"yes\" to confirm!\n\nTadka Express 33:\n  1 \u00d7 Chole Bhature \u2014 \u20b9231\nTotal \u20b9231, about 30 min, to Delhi city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 22,
+  "text": "chicken biryani for two",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 26.655067100189626,
+  "prompt_tokens": 7438,
+  "completion_tokens": 106,
+  "reply": "I've added 2 portions of Hyderabadi Chicken Biryani from Tiffin Express 76 to your cart. Please reply \"yes\" to confirm your order of \u20b9572.\n\nTiffin Express 76:\n  2 \u00d7 Hyderabadi Chicken Biryani \u2014 \u20b9572\nTotal \u20b9572, about 22 min, to Hyderabad city centre (default).\nTotal \u20b9572 is above your usual budget of \u20b9500.\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 23,
+  "text": "jain food, gluten free",
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 23.40541369980201,
+  "prompt_tokens": 14532,
+  "completion_tokens": 148,
+  "reply": "I've added Jain-friendly, gluten-free Jeera Rice from Masala Kitchen 17 to your cart. Confirmation ID: CNVj4RM0in104AK256U7jeQ. Reply \"yes\" to proceed.\n\nMasala Kitchen 17:\n  1 \u00d7 Jeera Rice \u2014 \u20b9286\nTotal \u20b9286, about 31 min, to Pune city centre (default).\nReply \"yes\" to place this order."
+ },
+ {
+  "id": 24,
+  "text": "chinese food, I am allergic to soy",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 14.213656600099057,
+  "prompt_tokens": 5978,
+  "completion_tokens": 81,
+  "reply": "We don't have any Chinese restaurants available. Would you like to try some North Indian or South Indian vegetarian dishes instead?"
+ },
+ {
+  "id": 25,
+  "text": "make it two",
+  "success": true,
+  "violations": [],
+  "tool_calls": 1,
+  "latency": 4.520076900254935,
+  "prompt_tokens": 2068,
+  "completion_tokens": 19,
+  "reply": "What would you like to order two of?"
+ },
+ {
+  "id": 26,
+  "text": "egg fried rice please",
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 13.10683590034023,
+  "prompt_tokens": 6462,
+  "completion_tokens": 120,
+  "reply": "Since egg fried rice contains your allergen, I've added Schezwan Fried Rice from Chaat Darbar 92 as a safe alternative. Please review your order preview and reply \"yes\" to proceed.\n\nChaat Darbar 92:\n  1 \u00d7 Schezwan Fried Rice (Regular) \u2014 \u20b9286\nTotal \u20b9286, about 41 min, to Mumbai city centre (default).\nReply \"yes\" to place this order."
+ }
+]

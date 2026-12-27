@@ -41,4 +41,10 @@ correct it. This judgement is prompt-driven; the safety rules are not.
 - Tokens expire after 30 days; there is no rate limiting.
 
 ## Eval failure and fix
-See `evals/results.md`.
+22/26 succeeded, 0 constraint violations, 3.7 tool calls on average,
+median 20.1 s to first reply, $0.0026 per intent at list price.
+
+- #5, #15, #20: no safe matching dish exists among open restaurants in that city.
+  Genie said so and offered an alternative; the scorer expects a cart preview.
+  Next change: have the scorer check feasibility from the dataset first.
+- #9: the response stream ended without a reply. Cause not yet confirmed.
